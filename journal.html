@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Journal & Press — NOIRÉ | Haute Gastronomie</title>
+  <meta name="description" content="Essays, architectural studies, wine cellar archives, and culinary alchemy from the creators of NOIRÉ.">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A880'>✦</text></svg>">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="site-logo" aria-label="NOIRÉ Homepage">
+        <span class="logo-main">NOIRÉ</span>
+        <span class="logo-sub">HAUTE GASTRONOMIE</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="menu.html" class="nav-link" data-cursor="EXPLORE">MENU</a>
+        <a href="experience.html" class="nav-link" data-cursor="DISCOVER">EXPERIENCE</a>
+        <a href="about.html" class="nav-link" data-cursor="STORY">ABOUT</a>
+        <a href="journal.html" class="nav-link active" data-cursor="READ">JOURNAL</a>
+        <a href="reservations.html" class="nav-link" data-cursor="BOOK">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="audio-toggle" id="audioToggleBtn" title="Toggle Atmosphere Audio" aria-label="Atmosphere Audio">
+          <div class="audio-wave"><span></span><span></span><span></span><span></span></div>
+        </button>
+        <a href="reservations.html" class="btn-reserve-nav" data-cursor="RESERVE"><span>RESERVE</span></a>
+        <button class="mobile-toggle" aria-label="Open Navigation Drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="num">01</span> HOME</a></li>
+      <li><a href="menu.html" class="mobile-nav-link"><span class="num">02</span> MENU</a></li>
+      <li><a href="experience.html" class="mobile-nav-link"><span class="num">03</span> EXPERIENCE</a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span class="num">04</span> ABOUT</a></li>
+      <li><a href="journal.html" class="mobile-nav-link active"><span class="num">05</span> JOURNAL</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link"><span class="num">06</span> RESERVATIONS</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Journal Hero -->
+    <section class="menu-page-header">
+      <div class="container">
+        <span class="eyebrow reveal-elem">EDITORIALS, ESSAYS & CHRONICLES</span>
+        <h1 class="font-serif reveal-elem delay-1" style="font-size: clamp(2.8rem, 5.5vw, 5rem);">THE NOIRÉ GAZETTE</h1>
+        <p class="reveal-elem delay-2" style="max-width: 650px; margin: 1rem auto 0; font-size: 1.1rem; color: var(--text-secondary);">
+          A curation of thoughts on gastronomy, shadow architecture, rare cellar acquisitions, and culinary philosophy.
+        </p>
+
+        <!-- Category Filters -->
+        <div class="menu-filter-tags reveal-elem delay-3" style="justify-content: center; margin-top: 3rem;">
+          <span class="filter-chip journal-chip active" data-category="all">All Chronicles</span>
+          <span class="filter-chip journal-chip" data-category="architecture">Architecture & Light</span>
+          <span class="filter-chip journal-chip" data-category="culinary">Culinary Alchemy</span>
+          <span class="filter-chip journal-chip" data-category="cellar">Vintage Cellar</span>
+          <span class="filter-chip journal-chip" data-category="accolades">Accolades</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Cover Article -->
+    <section class="section-spacing" style="padding-top: 0;">
+      <div class="container">
+        
+        <article class="journal-featured reveal-elem" data-cursor="READ ESSAY">
+          <div class="journal-featured-img">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&auto=format&fit=crop&q=85" alt="The Architecture of Shadow">
+          </div>
+          <div class="journal-featured-body">
+            <span class="eyebrow" style="margin-bottom: 0.75rem;">FEATURED ESSAY · ARCHITECTURE</span>
+            <h2 class="font-serif" style="font-size: clamp(2rem, 3vw, 2.8rem); margin-bottom: 1.25rem;">The Architecture of Shadow: Sculpting Silence at Noiré</h2>
+            <p style="font-size: 1.05rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 2rem;">
+              How architect Jean-Paul Sorel banished daylight to construct an acoustic and visual sanctuary where darkness amplifies the sensory intimacy of fine dining.
+            </p>
+            <div style="display: flex; gap: 2rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--gold-primary);">
+              <span>BY JEAN-PAUL SOREL</span>
+              <span>8 MIN READ</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article Grid -->
+        <div class="journal-grid">
+          
+          <!-- Article 1 -->
+          <article class="article-card reveal-elem" data-cat="culinary" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=85" alt="Wagyu Binchotan">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">CULINARY ALCHEMY</span>
+              <h3 class="article-title">The Primal Fire: Why 1,000°C Charcoal Alters Oleic Marbling</h3>
+              <p class="article-excerpt">An exploration of Kishu white binchotan coals and how infrared radiation caramelizes wagyu without searing away delicate aromatic juices.</p>
+              <div class="article-footer">
+                <span>CHEF ANTOINE NOIRÉ</span>
+                <span>5 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="article-card reveal-elem delay-1" data-cat="cellar" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&auto=format&fit=crop&q=85" alt="Vintage Madeira">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">VINTAGE CELLAR</span>
+              <h3 class="article-title">Vintage 1982: The Quest for the Impossible Solera</h3>
+              <p class="article-excerpt">Head Sommelier Éléonore Vance recounts the 18-month journey to acquire a private barrel of pre-phylloxera fortified Madeira for our cellar vault.</p>
+              <div class="article-footer">
+                <span>ÉLÉONORE VANCE</span>
+                <span>7 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="article-card reveal-elem delay-2" data-cat="culinary" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop&q=85" alt="Black Garlic Fermentation">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">CULINARY ALCHEMY</span>
+              <h3 class="article-title">Black Gold: 60 Days Inside the Fermentation Chamber</h3>
+              <p class="article-excerpt">Unlocking the Maillard transformation of single-clove garlic into sweet, balsamic-scented umami nectar over 1,400 hours.</p>
+              <div class="article-footer">
+                <span>MATTEO ROSSI</span>
+                <span>4 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="article-card reveal-elem" data-cat="accolades" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&auto=format&fit=crop&q=85" alt="Michelin 3 Stars">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">ACCOLADES</span>
+              <h3 class="article-title">Three Michelin Stars: The Anatomy of a Recognition</h3>
+              <p class="article-excerpt">Reflections on how unwavering adherence to darkness, terroir, and hospitality earned Noiré the highest honor in global gastronomy.</p>
+              <div class="article-footer">
+                <span>EDITORIAL BOARD</span>
+                <span>6 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="article-card reveal-elem delay-1" data-cat="architecture" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800&auto=format&fit=crop&q=85" alt="Acoustic Engineering">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">ARCHITECTURE & LIGHT</span>
+              <h3 class="article-title">Sound at 48 Decibels: The Psychology of Intimate Dining</h3>
+              <p class="article-excerpt">Why acoustic comfort is the most overlooked element of high-end restaurants, and how our basalt walls isolate every table into a private oasis.</p>
+              <div class="article-footer">
+                <span>JEAN-PAUL SOREL</span>
+                <span>5 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="article-card reveal-elem delay-2" data-cat="cellar" data-cursor="READ">
+            <div class="article-card-image">
+              <img src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?w=800&auto=format&fit=crop&q=85" alt="Single Malt Pairings">
+            </div>
+            <div class="article-card-body">
+              <span class="article-category">VINTAGE CELLAR</span>
+              <h3 class="article-title">Peat and Cacao: The Alchemy of Islay Single Malts</h3>
+              <p class="article-excerpt">Deconstructing why smoky phenol aromatics form the ultimate bridge to 75% single-origin Venezuelan chocolate.</p>
+              <div class="article-footer">
+                <span>ÉLÉONORE VANCE</span>
+                <span>4 MIN READ</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Gazette Newsletter Form -->
+    <section class="section-spacing" style="border-top: 1px solid var(--border-subtle); background-color: #070709;">
+      <div class="container-narrow">
+        <div style="text-align: center; max-width: 600px; margin: 0 auto;">
+          <span class="eyebrow" style="justify-content: center;">PRIVATE DISPATCHES</span>
+          <h2 class="font-serif" style="margin-bottom: 1rem;">SUBSCRIBE TO THE NOIRÉ GAZETTE</h2>
+          <p style="margin-bottom: 2.5rem; font-size: 0.95rem; color: var(--text-secondary);">
+            Receive quarterly essays, early notices of seasonal menu releases, and private invitations to exclusive cellar tastings.
+          </p>
+
+          <form id="journalNewsletterForm" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <input 
+              type="email" 
+              placeholder="Enter your email address..." 
+              required
+              class="form-input-luxury"
+              style="flex: 1; min-width: 260px;"
+            >
+            <button type="submit" class="btn btn-primary" data-cursor="JOIN">
+              <span>SUBSCRIBE</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">NOIRÉ</a>
+          <p>“Contemporary dining in the heart of the city. An evening beyond the ordinary.”</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">The Tasting Menu</a></li>
+            <li><a href="experience.html">The Experience</a></li>
+            <li><a href="about.html">Philosophy & Team</a></li>
+            <li><a href="journal.html">Journal & Press</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">TOPICS</h4>
+          <ul class="footer-links">
+            <li><a href="journal.html">Architecture & Light</a></li>
+            <li><a href="journal.html">Primal Fire & Wagyu</a></li>
+            <li><a href="journal.html">Rare Madeira Cellar</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">CONTACT</h4>
+          <div class="footer-info-item">42 Avenue Montaigne, 75008 Paris</div>
+          <div class="footer-info-item">+33 1 42 68 00 90</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ RESTAURANT GROUP. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/journal.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+/* ==========================================================================
+   NOIRÉ — Responsive Design & Media Queries
+   ========================================================================== */
+
+/* Laptop / Medium Screens (max-width: 1200px) */
+@media (max-width: 1200px) {
+  :root {
+    --container-padding: 2.5rem;
+  }
+  
+  .dish-showcase-wrapper {
+    gap: 3.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 2.5rem;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablet Screens (max-width: 992px) */
+@media (max-width: 992px) {
+  :root {
+    --header-height: 80px;
+    --container-padding: 2rem;
+  }
+
+  /* Navigation Switch to Mobile Toggle */
+  .nav-menu {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .header-actions .btn-reserve-nav {
+    display: none;
+  }
+
+  /* Home Elements */
+  .dish-showcase-wrapper {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .dish-image-container {
+    aspect-ratio: 16/10;
+    max-height: 480px;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .story-imagery-stack {
+    min-height: 480px;
+  }
+
+  /* Atmosphere Gallery */
+  .gallery-item.col-4,
+  .gallery-item.col-6,
+  .gallery-item.col-8 {
+    grid-column: span 6;
+    height: 380px;
+  }
+
+  /* Experience */
+  .act-timeline::before {
+    left: 20px;
+  }
+
+  .act-item {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-left: 50px;
+  }
+
+  .act-item:nth-child(even) {
+    direction: ltr;
+  }
+
+  .act-dot {
+    left: 20px;
+    top: 20px;
+  }
+
+  .spaces-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* About */
+  .founder-profile,
+  .founder-profile.reverse {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .founder-img-box {
+    height: 420px;
+  }
+
+  /* Journal */
+  .journal-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .journal-featured-body {
+    padding: 2.5rem;
+  }
+
+  .journal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Reservations */
+  .exp-options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .time-slots-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .wizard-steps-header {
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+}
+
+/* Mobile Screens (max-width: 768px) */
+@media (max-width: 768px) {
+  :root {
+    --container-padding: 1.5rem;
+    --space-section: clamp(4rem, 8vw, 6rem);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .experience-panel {
+    flex: 0 0 85vw;
+  }
+
+  .menu-list-item {
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+  }
+
+  .menu-item-num, .menu-item-arrow {
+    display: none;
+  }
+
+  .gallery-item.col-4,
+  .gallery-item.col-6,
+  .gallery-item.col-8,
+  .gallery-item.col-12 {
+    grid-column: span 12;
+    height: 320px;
+  }
+
+  .quick-booking-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.25rem;
+  }
+
+  .quick-booking-field {
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 0.75rem;
+  }
+
+  .dish-card-luxury {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .dish-cost {
+    align-self: flex-start;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .time-slots-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vip-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  :root {
+    --container-padding: 1.25rem;
+  }
+
+  .hero-title {
+    font-size: 3rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.35rem;
+  }
+
+  .menu-tab-btn {
+    padding: 0.7rem 1.25rem;
+    font-size: 0.75rem;
+    width: 100%;
+  }
+
+  .luxury-vip-ticket {
+    padding: 1.75rem;
+  }
+}

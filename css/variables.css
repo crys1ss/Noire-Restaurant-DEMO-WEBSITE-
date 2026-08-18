@@ -1,0 +1,85 @@
+/* ==========================================================================
+   NOIRÉ — Design System & Custom Properties
+   Aesthetic: Dark, Sensual, Editorial, High-Fashion Fine Dining
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --bg-primary: #08080A;
+  --bg-secondary: #0F0F13;
+  --bg-tertiary: #16161B;
+  --bg-surface: #1B1B22;
+  --bg-glass: rgba(15, 15, 19, 0.72);
+  --bg-glass-heavy: rgba(8, 8, 10, 0.88);
+  
+  /* Accent & Luxury Gold / Champagne Tones */
+  --gold-primary: #C5A880;
+  --gold-light: #E2CEB3;
+  --gold-dark: #9A7B52;
+  --gold-glow: rgba(197, 168, 128, 0.25);
+  --gold-subtle: rgba(197, 168, 128, 0.12);
+
+  /* Typography Colors */
+  --text-primary: #F5F2EB;     /* Warm Silk Ivory */
+  --text-secondary: #C8C3BA;   /* Soft Linen */
+  --text-muted: #827E76;       /* Aged Champagne Smoke */
+  --text-subtle: #4D4B46;      /* Charcoal Taupe */
+
+  /* Borders & Dividers */
+  --border-subtle: rgba(245, 242, 235, 0.08);
+  --border-medium: rgba(245, 242, 235, 0.15);
+  --border-gold: rgba(197, 168, 128, 0.28);
+  --border-gold-strong: rgba(197, 168, 128, 0.6);
+
+  /* Typography System */
+  --font-serif: 'Cormorant Garamond', 'Cinzel', 'Playfair Display', Georgia, serif;
+  --font-display: 'Cinzel', 'Cormorant Garamond', serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Fluid Font Sizes */
+  --fs-hero: clamp(3rem, 7vw + 1rem, 7.5rem);
+  --fs-h1: clamp(2.5rem, 5vw + 0.5rem, 4.5rem);
+  --fs-h2: clamp(2rem, 3.5vw + 0.5rem, 3.25rem);
+  --fs-h3: clamp(1.5rem, 2.5vw + 0.25rem, 2.25rem);
+  --fs-h4: clamp(1.2rem, 1.5vw + 0.2rem, 1.6rem);
+  --fs-body-lg: clamp(1.05rem, 1.1vw, 1.25rem);
+  --fs-body: clamp(0.95rem, 1vw, 1.05rem);
+  --fs-body-sm: 0.875rem;
+  --fs-caption: 0.75rem;
+  --fs-micro: 0.6875rem;
+
+  /* Spacing Scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 9rem;
+  --space-section: clamp(5rem, 10vw, 11rem);
+
+  /* Layout */
+  --container-max: 1540px;
+  --container-padding: clamp(1.5rem, 4vw, 4.5rem);
+  --header-height: 96px;
+  --header-height-scrolled: 72px;
+
+  /* Motion & Easings */
+  --ease-cinematic: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-smooth: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --transition-slow: 1.1s var(--ease-cinematic);
+  --transition-normal: 0.65s var(--ease-smooth);
+  --transition-fast: 0.35s ease;
+
+  /* Shadows & Depth */
+  --shadow-subtle: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+  --shadow-elevated: 0 25px 50px -15px rgba(0, 0, 0, 0.9);
+  --shadow-gold: 0 0 40px rgba(197, 168, 128, 0.15);
+
+  /* Glassmorphism */
+  --blur-subtle: blur(12px);
+  --blur-medium: blur(20px);
+  --blur-heavy: blur(32px);
+}

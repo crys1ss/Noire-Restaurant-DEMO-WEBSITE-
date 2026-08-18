@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOIRÉ — An Evening Beyond the Ordinary | Luxury Fine Dining</title>
+  <meta name="description" content="NOIRÉ is an intimate, award-winning fine dining sanctuary where contemporary gastronomy converges with architectural darkness and bespoke sensory craftsmanship.">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A880'>✦</text></svg>">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Page Transition Curtain -->
+  <div class="page-transition-curtain">
+    <div class="curtain-logo">NOIRÉ</div>
+    <div class="curtain-bar"></div>
+  </div>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="site-logo" aria-label="NOIRÉ Homepage">
+        <span class="logo-main">NOIRÉ</span>
+        <span class="logo-sub">HAUTE GASTRONOMIE</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="menu.html" class="nav-link" data-cursor="EXPLORE">MENU</a>
+        <a href="experience.html" class="nav-link" data-cursor="DISCOVER">EXPERIENCE</a>
+        <a href="about.html" class="nav-link" data-cursor="STORY">ABOUT</a>
+        <a href="journal.html" class="nav-link" data-cursor="READ">JOURNAL</a>
+        <a href="reservations.html" class="nav-link" data-cursor="BOOK">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Ambient Sound Toggle -->
+        <button class="audio-toggle" id="audioToggleBtn" title="Toggle Atmosphere Audio" aria-label="Atmosphere Audio">
+          <div class="audio-wave">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </button>
+
+        <a href="reservations.html" class="btn-reserve-nav" data-cursor="RESERVE">
+          <span>RESERVE</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" aria-label="Open Navigation Drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link active"><span class="num">01</span> HOME</a></li>
+      <li><a href="menu.html" class="mobile-nav-link"><span class="num">02</span> MENU</a></li>
+      <li><a href="experience.html" class="mobile-nav-link"><span class="num">03</span> EXPERIENCE</a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span class="num">04</span> ABOUT</a></li>
+      <li><a href="journal.html" class="mobile-nav-link"><span class="num">05</span> JOURNAL</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link"><span class="num">06</span> RESERVATIONS</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <p class="mobile-drawer-info">NOIRÉ · 42 Avenue Montaigne, 8th Arrondissement, Paris</p>
+      <p class="mobile-drawer-info">Tuesday – Sunday · 18:30 – 00:00</p>
+      <a href="reservations.html" class="btn btn-primary" style="margin-top: 1rem;">REQUEST A TABLE</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-wrapper">
+        <img 
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1920&auto=format&fit=crop&q=90" 
+          alt="NOIRÉ Dramatic Plated Culinary Art" 
+          class="hero-bg-image"
+        >
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="reveal-mask">
+          <span class="eyebrow reveal-elem delay-1">AN INTIMATE CULINARY SANCTUARY</span>
+        </div>
+        
+        <div class="reveal-mask">
+          <h1 class="hero-title reveal-elem delay-2">NOIRÉ</h1>
+        </div>
+
+        <div class="reveal-mask">
+          <p class="hero-tagline reveal-elem delay-3">“An evening beyond the ordinary.”</p>
+        </div>
+
+        <div class="reveal-mask">
+          <p class="hero-description reveal-elem delay-4">Contemporary cuisine. Intimate atmosphere. Unforgettable evenings.</p>
+        </div>
+
+        <div class="hero-actions reveal-elem delay-5">
+          <a href="reservations.html" class="btn btn-primary" data-cursor="RESERVE">
+            <span>Reserve a Table</span>
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="menu.html" class="btn btn-secondary" data-cursor="EXPLORE">
+            <span>Explore the Menu</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Vertical Scroll Indicator -->
+      <a href="#artOfEvening" class="hero-scroll-indicator" aria-label="Scroll to discover">
+        <span>SCROLL TO DISCOVER</span>
+        <div class="scroll-line"></div>
+      </a>
+    </section>
+
+    <!-- ==========================================================================
+         SIGNATURE EXPERIENCE: THE ART OF THE EVENING (HORIZONTAL STORY)
+         ========================================================================== -->
+    <section class="section-spacing" id="artOfEvening">
+      <div class="container" style="margin-bottom: 2rem;">
+        <div class="reveal-mask">
+          <span class="eyebrow reveal-elem">THE IMMERSIVE JOURNEY</span>
+        </div>
+        <div class="reveal-mask">
+          <h2 class="reveal-elem delay-1" style="font-size: clamp(2.2rem, 4vw, 3.5rem);">THE ART OF THE EVENING</h2>
+        </div>
+        <p class="reveal-elem delay-2" style="max-width: 620px; margin-top: 1rem; color: var(--text-secondary);">
+          Every detail at Noiré is an orchestrated dialogue between shadow, flame, architectural acoustic resonance, and rare seasonal terroir.
+        </p>
+      </div>
+
+      <!-- Drag & Scroll Horizontal Panels -->
+      <div class="experience-scroll-container" data-cursor="DRAG">
+        <!-- Panel 1 -->
+        <article class="experience-panel">
+          <div class="experience-panel-image">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1000&auto=format&fit=crop&q=85" alt="Acoustic Arrival Chamber">
+          </div>
+          <div class="experience-panel-content">
+            <div class="panel-step-num">ACT I · 18:30</div>
+            <h3 class="panel-title font-serif">The Descent & Elixirs</h3>
+            <p class="panel-text">Transition through our sound-dampened obsidian vestibule. Savor rare cold-distilled botanical aperitifs infused with mountain pine resin and wild bergamot.</p>
+          </div>
+        </article>
+
+        <!-- Panel 2 -->
+        <article class="experience-panel">
+          <div class="experience-panel-image">
+            <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=1000&auto=format&fit=crop&q=85" alt="Elemental Fire & Charcoal Hearth">
+          </div>
+          <div class="experience-panel-content">
+            <div class="panel-step-num">ACT II · 20:00</div>
+            <h3 class="panel-title font-serif">Elemental Fire & Plating</h3>
+            <p class="panel-text">Witness the choreography of the open hearth. Japanese binchotan coals char aged Miyazaki wagyu while chef hands assemble microscopic emulsions with tweezers.</p>
+          </div>
+        </article>
+
+        <!-- Panel 3 -->
+        <article class="experience-panel">
+          <div class="experience-panel-image">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=85" alt="The Sommelier Vault">
+          </div>
+          <div class="experience-panel-content">
+            <div class="panel-step-num">ACT III · 21:30</div>
+            <h3 class="panel-title font-serif">The Sommelier Vault</h3>
+            <p class="panel-text">Centuries of subterranean viniculture unlocked. 2,400 allocated vintages curated across legendary Grand Crus, biodynamic cult producers, and rare Madeira archives.</p>
+          </div>
+        </article>
+
+        <!-- Panel 4 -->
+        <article class="experience-panel">
+          <div class="experience-panel-image">
+            <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?w=1000&auto=format&fit=crop&q=85" alt="The Twilight Dissolution">
+          </div>
+          <div class="experience-panel-content">
+            <div class="panel-step-num">ACT IV · 23:00</div>
+            <h3 class="panel-title font-serif">The Obsidian Twilight</h3>
+            <p class="panel-text">Single-origin Peruvian cacao tempered with smoked sea salt and 30-year peated Islay single malts, savored in candlelit seclusion.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         EDITORIAL MENU SECTION WITH CURSOR HOVER PREVIEWS
+         ========================================================================== -->
+    <section class="section-spacing" id="menuPreview" style="background-color: #0c0c0f;">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 2rem;">
+          <div>
+            <div class="reveal-mask">
+              <span class="eyebrow reveal-elem">HAUTE CUISINE COMPOSITIONS</span>
+            </div>
+            <div class="reveal-mask">
+              <h2 class="reveal-elem delay-1">A MENU WITHOUT COMPROMISE</h2>
+            </div>
+          </div>
+
+          <a href="menu.html" class="btn-text reveal-elem delay-2" data-cursor="VIEW">
+            <span>View Full 12-Course Tasting Menu</span>
+          </a>
+        </div>
+
+        <!-- Interactive Editorial List Items with Floating Image Previews -->
+        <div class="editorial-menu-list">
+          
+          <!-- Dish 1 -->
+          <div class="menu-list-item reveal-elem delay-1" 
+               data-preview="https://images.unsplash.com/photo-1544025162-d76694265947?w=800&auto=format&fit=crop&q=85"
+               data-cursor="VIEW DISH">
+            <span class="menu-item-num">01</span>
+            <div class="menu-item-info">
+              <h3 class="menu-item-title">Miyazaki A5 Wagyu Tenderloin</h3>
+              <p class="menu-item-desc">Binchotan charred · Fermented black garlic glaze · Chanterelles · Smoked bone marrow jus</p>
+            </div>
+            <span class="menu-item-price">$95</span>
+            <span class="menu-item-arrow">→</span>
+          </div>
+
+          <!-- Dish 2 -->
+          <div class="menu-list-item reveal-elem delay-2" 
+               data-preview="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800&auto=format&fit=crop&q=85"
+               data-cursor="VIEW DISH">
+            <span class="menu-item-num">02</span>
+            <div class="menu-item-info">
+              <h3 class="menu-item-title">Norwegian Langoustine & Périgord Truffle</h3>
+              <p class="menu-item-desc">Butter-poached sweet shellfish · Shaved winter black diamond truffle · Dashi reduction</p>
+            </div>
+            <span class="menu-item-price">$82</span>
+            <span class="menu-item-arrow">→</span>
+          </div>
+
+          <!-- Dish 3 -->
+          <div class="menu-list-item reveal-elem delay-3" 
+               data-preview="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800&auto=format&fit=crop&q=85"
+               data-cursor="VIEW DISH">
+            <span class="menu-item-num">03</span>
+            <div class="menu-item-info">
+              <h3 class="menu-item-title">Royal Oscietra Caviar Tartlet</h3>
+              <p class="menu-item-desc">Buckwheat sable crust · Smoked crème fraîche · Meyer lemon blossom gel</p>
+            </div>
+            <span class="menu-item-price">$68</span>
+            <span class="menu-item-arrow">→</span>
+          </div>
+
+          <!-- Dish 4 -->
+          <div class="menu-list-item reveal-elem delay-4" 
+               data-preview="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop&q=85"
+               data-cursor="VIEW DISH">
+            <span class="menu-item-num">04</span>
+            <div class="menu-item-info">
+              <h3 class="menu-item-title">Aged Challandais Duck Breast</h3>
+              <p class="menu-item-desc">Dry-aged 21 days · Foraged elderberry reduction · Caramelized salsify · Lavender ash</p>
+            </div>
+            <span class="menu-item-price">$78</span>
+            <span class="menu-item-arrow">→</span>
+          </div>
+
+          <!-- Dish 5 -->
+          <div class="menu-list-item reveal-elem delay-5" 
+               data-preview="https://images.unsplash.com/photo-1579372786545-d24232daf58c?w=800&auto=format&fit=crop&q=85"
+               data-cursor="VIEW DISH">
+            <span class="menu-item-num">05</span>
+            <div class="menu-item-info">
+              <h3 class="menu-item-title">The Obsidian Dark Chocolate Sphere</h3>
+              <p class="menu-item-desc">75% Venezuelan single-origin · Smoked gold leaf · Tonka bean core · Laphroaig mist</p>
+            </div>
+            <span class="menu-item-price">$42</span>
+            <span class="menu-item-arrow">→</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SIGNATURE DISH SHOWCASE: 01/05 INTERACTIVE CROSSFADER
+         ========================================================================== -->
+    <section class="section-spacing" id="signatureDish">
+      <div class="container">
+        <div class="dish-showcase-wrapper">
+          
+          <!-- Image Container with Stacking Crossfades -->
+          <div class="dish-image-container" data-cursor="DISCOVER">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1200&auto=format&fit=crop&q=90" alt="Miyazaki Wagyu" class="dish-slide-img is-active">
+            <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=1200&auto=format&fit=crop&q=90" alt="Norwegian Langoustine" class="dish-slide-img">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=1200&auto=format&fit=crop&q=90" alt="Oscietra Caviar" class="dish-slide-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&auto=format&fit=crop&q=90" alt="Aged Challandais Duck" class="dish-slide-img">
+            <img src="https://images.unsplash.com/photo-1579372786545-d24232daf58c?w=1200&auto=format&fit=crop&q=90" alt="Obsidian Chocolate" class="dish-slide-img">
+          </div>
+
+          <!-- Dynamic Content Side -->
+          <div class="dish-content-container">
+            <div class="dish-meta-header">
+              <span class="eyebrow" style="margin-bottom: 0;">THE SIGNATURE CREATION</span>
+              <span class="dish-index-counter">01 / 05</span>
+            </div>
+
+            <!-- Slide Text 1 -->
+            <div class="dish-slide-text is-active">
+              <span class="dish-course-tag">COURSE 08 · FIRE & TERROIR</span>
+              <h2 class="dish-title">Charred Miyazaki A5 Wagyu</h2>
+              <p class="dish-ingredients">“Black Garlic Purée · Morels · Fermented Plum · Smoked Bone Jus”</p>
+              <p class="dish-description">
+                Sourced from the pristine pastures of Kyushu, seared over artisanal Kishu binchotan charcoal for three seconds to unlock intramuscular oleic marble, finished with a 48-hour black garlic glaze and autumn pine oil.
+              </p>
+            </div>
+
+            <!-- Slide Text 2 -->
+            <div class="dish-slide-text">
+              <span class="dish-course-tag">COURSE 04 · SEABED HARMONY</span>
+              <h2 class="dish-title">Norwegian Langoustine</h2>
+              <p class="dish-ingredients">“Black Périgord Truffle · Dashi Emulsion · Wild Sea Purslane”</p>
+              <p class="dish-description">
+                Hand-harvested in the frigid depths of the Lofoten archipelago, gently butter-poached at 54°C to preserve sweetness, accented by freshly shaved black diamonds and a reduced kelp broth.
+              </p>
+            </div>
+
+            <!-- Slide Text 3 -->
+            <div class="dish-slide-text">
+              <span class="dish-course-tag">COURSE 02 · OCEAN VELVET</span>
+              <h2 class="dish-title">Imperial Oscietra Caviar</h2>
+              <p class="dish-ingredients">“Buckwheat Crisp · Smoked Crème Fraîche · Bergamot Nectar”</p>
+              <p class="dish-description">
+                Aged in dark oak barrels for 90 days. Served atop warm, hand-rolled buckwheat puff pastry with delicate notes of hazelnut, sea spray, and Meyer lemon blossom.
+              </p>
+            </div>
+
+            <!-- Slide Text 4 -->
+            <div class="dish-slide-text">
+              <span class="dish-course-tag">COURSE 07 · HEARTH ROAST</span>
+              <h2 class="dish-title">Aged Challandais Duck</h2>
+              <p class="dish-ingredients">“Elderberry Reduction · Salsify · Lavender Smoke · Charcoal Ash”</p>
+              <p class="dish-description">
+                Dry-aged in our salt-brick cellar for 21 days, slowly roasted over wild cherrywood embers, complemented by tart foraged elderberries and botanical mountain lavender.
+              </p>
+            </div>
+
+            <!-- Slide Text 5 -->
+            <div class="dish-slide-text">
+              <span class="dish-course-tag">COURSE 11 · THE SWEET VOID</span>
+              <h2 class="dish-title">The Obsidian Sphere</h2>
+              <p class="dish-ingredients">“75% Single Origin Cacao · 24k Smoked Gold · Tonka · Peated Islay Mist”</p>
+              <p class="dish-description">
+                A fragile sphere of single-estate chocolate encasing warm smoked caramel and tonka bean cream, misted at the table with 30-year-old peated scotch whiskey.
+              </p>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="dish-nav-controls">
+              <button class="dish-nav-btn dish-prev-btn" aria-label="Previous Signature Dish">←</button>
+              <button class="dish-nav-btn dish-next-btn" aria-label="Next Signature Dish">→</button>
+              
+              <div class="dish-nav-dots">
+                <span class="dish-dot is-active"></span>
+                <span class="dish-dot"></span>
+                <span class="dish-dot"></span>
+                <span class="dish-dot"></span>
+                <span class="dish-dot"></span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         RESTAURANT STORY: CRAFTED IN THE DARK
+         ========================================================================== -->
+    <section class="section-spacing" id="story" style="background-color: #070709;">
+      <div class="container">
+        
+        <!-- Large Editorial Pull Quote -->
+        <div class="pull-quote reveal-elem">
+          <span class="eyebrow" style="margin-bottom: 1.5rem;">THE NOIRÉ PHILOSOPHY</span>
+          <blockquote>“Every plate is composed like a memory — fleeting, intense, and etched in silence.”</blockquote>
+          <cite>Chef Antoine Noiré & Architect Jean-Paul Sorel</cite>
+        </div>
+
+        <div class="story-grid" style="margin-top: 5rem;">
+          
+          <!-- Asymmetric Visual Stack -->
+          <div class="story-imagery-stack reveal-elem">
+            <div class="story-img-main">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=85" alt="Architectural Dining Room">
+            </div>
+            <div class="story-img-secondary">
+              <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&auto=format&fit=crop&q=85" alt="Chef Antoine Noiré Plating">
+            </div>
+          </div>
+
+          <!-- Narrative Text -->
+          <div class="story-content reveal-elem delay-1">
+            <span class="eyebrow">CRAFTED IN THE DARK</span>
+            <h2>AN ARCHITECTURE OF TASTE & SHADOW</h2>
+            
+            <p class="lead">
+              We conceived Noiré as a counterpoint to the relentless glare of modern life.
+            </p>
+            
+            <p>
+              In our subterranean dining room, natural light is banished in favor of calibrated architectural spots that illuminate only the crystal, the wine, and the edible art before you.
+            </p>
+
+            <p>
+              Our culinary philosophy rejects shortcuts. We collaborate exclusively with multi-generational biodynamic farmers, maritime divers who harvest at dawn, and master fermenters who age our vinegars in cedar barrels for half a decade.
+            </p>
+
+            <div class="story-features">
+              <div class="story-feature-item">
+                <strong>TERROIR INTEGRITY</strong>
+                <span>100% micro-seasonal ingredients sourced within 120km or sustainable coastal archipelagos.</span>
+              </div>
+              <div class="story-feature-item">
+                <strong>ANALOG ACOUSTICS</strong>
+                <span>Custom acoustic architecture tuned to 48dB for intimate, whisper-quiet conversations.</span>
+              </div>
+            </div>
+
+            <div style="margin-top: 2.5rem;">
+              <a href="about.html" class="btn btn-secondary" data-cursor="READ">
+                <span>Discover Our Story & Team</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ATMOSPHERE & ARCHITECTURE GALLERY
+         ========================================================================== -->
+    <section class="section-spacing" id="atmosphere">
+      <div class="container">
+        <div style="text-align: center; max-width: 720px; margin: 0 auto 3.5rem;">
+          <div class="reveal-mask">
+            <span class="eyebrow reveal-elem">THE ATMOSPHERIC CANVAS</span>
+          </div>
+          <div class="reveal-mask">
+            <h2 class="reveal-elem delay-1">AN IMMERSIVE SANCTUARY</h2>
+          </div>
+          <p class="reveal-elem delay-2" style="margin-top: 1rem;">
+            A visual glimpse into our candlelit dining chambers, culinary laboratory, and subterranean wine cathedral.
+          </p>
+        </div>
+
+        <!-- Asymmetrical Editorial Gallery Grid -->
+        <div class="atmosphere-gallery">
+          
+          <div class="gallery-item col-8 reveal-elem delay-1" data-cursor="EXPAND">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&auto=format&fit=crop&q=85" alt="Main Dining Room Sanctuary">
+            <div class="gallery-overlay">
+              <span class="gallery-item-sub">THE MAIN SALON</span>
+              <h3 class="gallery-item-title">Architectural Darkness & Calibrated Light</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item col-4 reveal-elem delay-2" data-cursor="EXPAND">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=800&auto=format&fit=crop&q=85" alt="Chef Plating with Precision">
+            <div class="gallery-overlay">
+              <span class="gallery-item-sub">THE KITCHEN HEARTH</span>
+              <h3 class="gallery-item-title">Microscopic Composition</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item col-4 reveal-elem delay-1" data-cursor="EXPAND">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&auto=format&fit=crop&q=85" alt="The Sommelier Cellar">
+            <div class="gallery-overlay">
+              <span class="gallery-item-sub">THE VAULT</span>
+              <h3 class="gallery-item-title">2,400 Grand Cru Selections</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item col-4 reveal-elem delay-2" data-cursor="EXPAND">
+            <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=800&auto=format&fit=crop&q=85" alt="Intimate Candlelit Table">
+            <div class="gallery-overlay">
+              <span class="gallery-item-sub">TABLESCAPE</span>
+              <h3 class="gallery-item-title">Bespoke Obsidian Glassware</h3>
+            </div>
+          </div>
+
+          <div class="gallery-item col-4 reveal-elem delay-3" data-cursor="EXPAND">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop&q=85" alt="Foraged Ingredients">
+            <div class="gallery-overlay">
+              <span class="gallery-item-sub">BOTANICALS</span>
+              <h3 class="gallery-item-title">Wild Terroir Sourcing</h3>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         RESERVATION CTA SECTION
+         ========================================================================== -->
+    <section class="section-spacing" id="reservationCTA">
+      <div class="container-narrow">
+        <div class="reservation-banner reveal-elem">
+          <span class="eyebrow" style="justify-content: center;">SEATING IS STRICTLY BY RESERVATION</span>
+          <h2 class="font-serif">YOUR TABLE AWAITS.</h2>
+          <p>
+            Join us for an evening shaped by flavour, atmosphere, and time. We accept reservations up to 60 days in advance.
+          </p>
+
+          <!-- Quick Booking Form Bar -->
+          <form action="reservations.html" method="GET" class="quick-booking-bar">
+            <div class="quick-booking-field">
+              <label for="quickDate">DATE</label>
+              <input type="date" id="quickDate" name="date" value="2026-08-22">
+            </div>
+
+            <div class="quick-booking-field">
+              <label for="quickTime">TIME</label>
+              <select id="quickTime" name="time">
+                <option value="18:30">18:30 — First Seating</option>
+                <option value="19:30" selected>19:30 — Prime Window</option>
+                <option value="20:30">20:30 — Evening Peak</option>
+                <option value="21:30">21:30 — Late Sanctuary</option>
+              </select>
+            </div>
+
+            <div class="quick-booking-field">
+              <label for="quickGuests">GUESTS</label>
+              <select id="quickGuests" name="guests">
+                <option value="2">2 Guests (Intimate)</option>
+                <option value="4" selected>4 Guests (Salon Table)</option>
+                <option value="6">6 Guests (Chef's Booth)</option>
+                <option value="private">8-12 Guests (Private Salon)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" data-cursor="BOOK">
+              <span>REQUEST A TABLE</span>
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       SITE FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">NOIRÉ</a>
+          <p>“Contemporary dining in the heart of the city. An evening beyond the ordinary.”</p>
+          <span class="eyebrow" style="font-size: 0.65rem; margin-bottom: 0;">MICHELIN GUIDE 2026 · 3 STARS</span>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">The Tasting Menu</a></li>
+            <li><a href="experience.html">The Experience</a></li>
+            <li><a href="about.html">Philosophy & Team</a></li>
+            <li><a href="journal.html">Journal & Press</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">DISCOVER</h4>
+          <ul class="footer-links">
+            <li><a href="reservations.html">Private Dining Salon</a></li>
+            <li><a href="experience.html#vault">The Wine Vault</a></li>
+            <li><a href="journal.html">Chef's Musings</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="reservations.html">Gift Experiences</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">LOCATION & HOURS</h4>
+          <div class="footer-info-item">
+            <strong>ADDRESS</strong>
+            42 Avenue Montaigne, 8th Arrondissement, 75008 Paris, France
+          </div>
+          <div class="footer-info-item">
+            <strong>SERVICE HOURS</strong>
+            Tuesday – Sunday · 18:30 – 00:00<br>
+            Closed Mondays
+          </div>
+          <div class="footer-info-item">
+            <strong>CONCIERGE</strong>
+            +33 1 42 68 00 90 · concierge@noire-paris.com
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ RESTAURANT GROUP. ALL RIGHTS RESERVED.</span>
+        <div class="footer-bottom-links">
+          <a href="reservations.html">Privacy Policy</a>
+          <a href="reservations.html">Terms of Seating</a>
+          <a href="reservations.html">Dietary Inquiries</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

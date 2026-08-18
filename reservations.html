@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve Your Table — NOIRÉ | Haute Gastronomie</title>
+  <meta name="description" content="Request a table at NOIRÉ. Select your experience, dining chamber, and timing for an unforgettable evening beyond the ordinary.">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A880'>✦</text></svg>">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="site-logo" aria-label="NOIRÉ Homepage">
+        <span class="logo-main">NOIRÉ</span>
+        <span class="logo-sub">HAUTE GASTRONOMIE</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="menu.html" class="nav-link" data-cursor="EXPLORE">MENU</a>
+        <a href="experience.html" class="nav-link" data-cursor="DISCOVER">EXPERIENCE</a>
+        <a href="about.html" class="nav-link" data-cursor="STORY">ABOUT</a>
+        <a href="journal.html" class="nav-link" data-cursor="READ">JOURNAL</a>
+        <a href="reservations.html" class="nav-link active" data-cursor="BOOK">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="audio-toggle" id="audioToggleBtn" title="Toggle Atmosphere Audio" aria-label="Atmosphere Audio">
+          <div class="audio-wave"><span></span><span></span><span></span><span></span></div>
+        </button>
+        <a href="reservations.html" class="btn-reserve-nav" data-cursor="RESERVE"><span>RESERVE</span></a>
+        <button class="mobile-toggle" aria-label="Open Navigation Drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="num">01</span> HOME</a></li>
+      <li><a href="menu.html" class="mobile-nav-link"><span class="num">02</span> MENU</a></li>
+      <li><a href="experience.html" class="mobile-nav-link"><span class="num">03</span> EXPERIENCE</a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span class="num">04</span> ABOUT</a></li>
+      <li><a href="journal.html" class="mobile-nav-link"><span class="num">05</span> JOURNAL</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link active"><span class="num">06</span> RESERVATIONS</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Reservations Hero -->
+    <section class="menu-page-header">
+      <div class="container">
+        <span class="eyebrow reveal-elem">BESPOKE TABLE BOOKING</span>
+        <h1 class="font-serif reveal-elem delay-1" style="font-size: clamp(2.8rem, 5.5vw, 5rem);">YOUR TABLE AWAITS</h1>
+        <p class="reveal-elem delay-2" style="max-width: 650px; margin: 1rem auto 0; font-size: 1.1rem; color: var(--text-secondary);">
+          Seating is strictly limited to 36 guests per service to guarantee absolute intimacy and culinary focus.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive 5-Step Reservation Wizard Suite -->
+    <section class="section-spacing" style="padding-top: 0;">
+      <div class="container-narrow">
+        
+        <div class="booking-wizard-wrapper reveal-elem">
+          
+          <!-- Wizard Steps Progress Bar -->
+          <div class="wizard-steps-header">
+            <div class="wizard-step-node active" data-step="1">
+              <span class="step-circle">01</span>
+              <span class="step-label">EXPERIENCE</span>
+            </div>
+            <div class="wizard-step-node" data-step="2">
+              <span class="step-circle">02</span>
+              <span class="step-label">DATE & TIME</span>
+            </div>
+            <div class="wizard-step-node" data-step="3">
+              <span class="step-circle">03</span>
+              <span class="step-label">SEATING</span>
+            </div>
+            <div class="wizard-step-node" data-step="4">
+              <span class="step-circle">04</span>
+              <span class="step-label">DETAILS</span>
+            </div>
+            <div class="wizard-step-node" data-step="5">
+              <span class="step-circle">05</span>
+              <span class="step-label">VIP PASS</span>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               STEP 1: EXPERIENCE SELECTION
+               ================================================================ -->
+          <div class="wizard-step-content active" id="step1">
+            <h3 class="font-serif" style="font-size: 2rem; margin-bottom: 0.75rem;">1. Select Your Dining Experience</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 0.95rem;">Choose the culinary format tailored to your evening.</p>
+
+            <div class="exp-options-grid">
+              
+              <!-- Option 1 -->
+              <div class="exp-option-card selected" data-exp-name="The Noiré Grand Experience ($240/guest)">
+                <span class="eyebrow" style="font-size: 0.6rem; margin-bottom: 0.5rem;">MOST CELEBRATED</span>
+                <h4 class="font-serif">The Grand Experience</h4>
+                <div class="exp-price">$240 <span style="font-size: 0.75rem; color: var(--text-muted);">/ GUEST</span></div>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7;">
+                  Our signature 12-course sensory journey featuring Miyazaki A5 wagyu, Norwegian langoustine, caviar, and black truffles.
+                </p>
+              </div>
+
+              <!-- Option 2 -->
+              <div class="exp-option-card" data-exp-name="The Botanical Synthesis ($210/guest)">
+                <span class="eyebrow" style="font-size: 0.6rem; margin-bottom: 0.5rem;">PLANT FORWARD</span>
+                <h4 class="font-serif">Botanical Synthesis</h4>
+                <div class="exp-price">$210 <span style="font-size: 0.75rem; color: var(--text-muted);">/ GUEST</span></div>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7;">
+                  A 10-course plant-focused symphony exploring wild foraged fungi, ancient grains, and Japanese cedar fermentation.
+                </p>
+              </div>
+
+              <!-- Option 3 -->
+              <div class="exp-option-card" data-exp-name="Chef's Hearth Counter Omakase ($280/guest)">
+                <span class="eyebrow" style="font-size: 0.6rem; margin-bottom: 0.5rem;">EXCLUSIVE (8 SEATS)</span>
+                <h4 class="font-serif">Chef's Hearth Counter</h4>
+                <div class="exp-price">$280 <span style="font-size: 0.75rem; color: var(--text-muted);">/ GUEST</span></div>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7;">
+                  14 interactive courses served directly over the glowing binchotan hearth by Chef Antoine Noiré and his senior brigade.
+                </p>
+              </div>
+
+            </div>
+
+            <div style="display: flex; justify-content: flex-end;">
+              <button type="button" class="btn btn-primary btn-step-next" data-cursor="NEXT">
+                <span>PROCEED TO DATE & TIME →</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               STEP 2: DATE & TIME MATRIX
+               ================================================================ -->
+          <div class="wizard-step-content" id="step2">
+            <h3 class="font-serif" style="font-size: 2rem; margin-bottom: 0.75rem;">2. Choose Date & Arrival Window</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 0.95rem;">Select your desired evening and seating time.</p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem;">
+              <div class="form-group-luxury">
+                <label for="bookingDate">RESERVATION DATE</label>
+                <input type="date" id="bookingDate" class="form-input-luxury" value="2026-08-28">
+              </div>
+
+              <div class="form-group-luxury">
+                <label for="bookingGuests">NUMBER OF GUESTS</label>
+                <select id="bookingGuests" class="form-input-luxury" style="cursor: pointer;">
+                  <option value="2 Guests" selected>2 Guests (Intimate Table)</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests (Salon Booth)</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="Private Salon (8-14)">Private Salon (8 – 14 Guests)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group-luxury">
+              <label>AVAILABLE SEATING SLOTS</label>
+              <div class="time-slots-grid">
+                <div class="time-slot-pill">18:30</div>
+                <div class="time-slot-pill">19:00</div>
+                <div class="time-slot-pill selected">19:30</div>
+                <div class="time-slot-pill">20:00</div>
+                <div class="time-slot-pill">20:30</div>
+                <div class="time-slot-pill">21:00</div>
+                <div class="time-slot-pill">21:30</div>
+                <div class="time-slot-pill">22:00</div>
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem;">
+              <button type="button" class="btn btn-secondary btn-step-prev">← BACK</button>
+              <button type="button" class="btn btn-primary btn-step-next" data-cursor="NEXT">
+                <span>SEATING PREFERENCE →</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               STEP 3: SEATING ATMOSPHERE PREFERENCE
+               ================================================================ -->
+          <div class="wizard-step-content" id="step3">
+            <h3 class="font-serif" style="font-size: 2rem; margin-bottom: 0.75rem;">3. Seating Atmosphere</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 0.95rem;">Select your preferred dining room ambience.</p>
+
+            <div class="exp-options-grid">
+              
+              <div class="exp-option-card seat-pref-btn selected">
+                <h4 class="font-serif">Intimate Obsidian Booth</h4>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-top: 0.5rem;">
+                  Surrounded by acoustic charcoal fluted stone and soft downlighting. Ultimate privacy.
+                </p>
+              </div>
+
+              <div class="exp-option-card seat-pref-btn">
+                <h4 class="font-serif">Hearth Front Counter</h4>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-top: 0.5rem;">
+                  Direct view of the live charcoal choreography, sommelier pairing station, and chef plating.
+                </p>
+              </div>
+
+              <div class="exp-option-card seat-pref-btn">
+                <h4 class="font-serif">Cellar Vault Alcove</h4>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-top: 0.5rem;">
+                  Nestled adjacent to our glass-encased 2,400 bottle Grand Cru collection.
+                </p>
+              </div>
+
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem;">
+              <button type="button" class="btn btn-secondary btn-step-prev">← BACK</button>
+              <button type="button" class="btn btn-primary btn-step-next" data-cursor="NEXT">
+                <span>GUEST DETAILS & DIETARY →</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               STEP 4: GUEST DETAILS & DIETARY NOTES
+               ================================================================ -->
+          <div class="wizard-step-content" id="step4">
+            <h3 class="font-serif" style="font-size: 2rem; margin-bottom: 0.75rem;">4. Guest Information & Notes</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 0.95rem;">Please provide your contact information and any dietary notes.</p>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+              <div class="form-group-luxury">
+                <label for="guestName">PRIMARY GUEST FULL NAME</label>
+                <input type="text" id="guestName" class="form-input-luxury" value="Lord Julian Sterling" required>
+              </div>
+
+              <div class="form-group-luxury">
+                <label for="guestEmail">EMAIL ADDRESS FOR CONFIRMATION</label>
+                <input type="email" id="guestEmail" class="form-input-luxury" value="julian.sterling@luxury.com" required>
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+              <div class="form-group-luxury">
+                <label for="guestPhone">MOBILE NUMBER</label>
+                <input type="tel" id="guestPhone" class="form-input-luxury" value="+33 6 12 34 56 78">
+              </div>
+
+              <div class="form-group-luxury">
+                <label for="guestOccasion">OCCASION (OPTIONAL)</label>
+                <select id="guestOccasion" class="form-input-luxury">
+                  <option value="None">Casual Fine Dining</option>
+                  <option value="Anniversary" selected>Anniversary Celebration</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Business Entertaining">Business Entertaining</option>
+                  <option value="Marriage Proposal">Marriage Proposal</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group-luxury">
+              <label for="guestDietary">DIETARY RESTRICTIONS & ALLERGIES</label>
+              <input type="text" id="guestDietary" class="form-input-luxury" placeholder="e.g. No shellfish for 1 guest, gluten-free preference, etc.">
+            </div>
+
+            <div style="display: flex; justify-content: space-between; margin-top: 3rem;">
+              <button type="button" class="btn btn-secondary btn-step-prev">← BACK</button>
+              <button type="button" class="btn btn-primary btn-step-next" data-cursor="CONFIRM">
+                <span>CONFIRM & GENERATE VIP PASS ✦</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ================================================================
+               STEP 5: INSTANT CONFIRMATION & DIGITAL VIP PASS
+               ================================================================ -->
+          <div class="wizard-step-content" id="step5">
+            <div style="text-align: center; margin-bottom: 2.5rem;">
+              <span class="eyebrow" style="justify-content: center;">RESERVATION SECURED</span>
+              <h3 class="font-serif" style="font-size: 2.5rem;">YOUR TABLE IS CONFIRMED</h3>
+              <p style="color: var(--text-secondary); max-width: 540px; margin: 0.5rem auto 0;">
+                A confirmation has been dispatched to your email. Please present your Digital VIP Pass upon arrival.
+              </p>
+            </div>
+
+            <!-- Digital Luxury VIP Ticket Pass -->
+            <div class="luxury-vip-ticket" id="vipTicketCard">
+              
+              <div class="vip-ticket-header">
+                <div>
+                  <div class="vip-pass-brand">NOIRÉ</div>
+                  <span style="font-size: 0.65rem; font-family: var(--font-display); letter-spacing: 0.25em; color: var(--gold-primary);">HAUTE GASTRONOMIE · PARIS</span>
+                </div>
+                <div style="text-align: right;">
+                  <div class="vip-item-label">BOOKING ID</div>
+                  <div class="vip-pass-id" id="ticketBookingId">NOIRE-883921</div>
+                </div>
+              </div>
+
+              <div class="vip-details-grid">
+                <div>
+                  <div class="vip-item-label">GUEST OF HONOR</div>
+                  <div class="vip-item-val" id="ticketGuestName">Lord Julian Sterling</div>
+                </div>
+
+                <div>
+                  <div class="vip-item-label">EXPERIENCE FORMAT</div>
+                  <div class="vip-item-val" id="ticketExp">The Noiré Grand Experience</div>
+                </div>
+
+                <div>
+                  <div class="vip-item-label">DATE & ARRIVAL TIME</div>
+                  <div class="vip-item-val" id="ticketDateTime">2026-08-28 at 19:30</div>
+                </div>
+
+                <div>
+                  <div class="vip-item-label">PARTY SIZE & SEATING</div>
+                  <div class="vip-item-val" id="ticketGuests">2 Guests · Intimate Booth</div>
+                </div>
+              </div>
+
+              <div class="vip-ticket-footer">
+                <div class="vip-barcode">||| | |||| | ||||| || ||| |||| | |||</div>
+                <button type="button" class="btn btn-secondary" id="btnPrintPass" style="padding: 0.6rem 1.4rem; font-size: 0.7rem;">
+                  <span>PRINT / SAVE PASS</span>
+                </button>
+              </div>
+
+            </div>
+
+            <div style="text-align: center; margin-top: 3rem;">
+              <a href="index.html" class="btn btn-text">
+                <span>RETURN TO HOMEPAGE</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Concierge Policies & FAQ -->
+    <section class="section-spacing" style="border-top: 1px solid var(--border-subtle); background-color: #070709;">
+      <div class="container-narrow">
+        <div style="text-align: center; margin-bottom: 3.5rem;">
+          <span class="eyebrow" style="justify-content: center;">CONCIERGE ASSISTANCE</span>
+          <h2 class="font-serif">FREQUENTLY ASKED QUESTIONS</h2>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+          <div>
+            <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.5rem; text-transform: uppercase;">CANCELLATION & RESCHEDULING</h4>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8;">
+              Because our ingredients are procured fresh daily from Arctic divers and truffle groves, cancellations must be made at least 48 hours prior to service.
+            </p>
+          </div>
+
+          <div>
+            <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.5rem; text-transform: uppercase;">VALET & ARRIVAL</h4>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8;">
+              Complimentary private valet service is provided at the entrance on Avenue Montaigne. Chauffeurs are welcomed in our lounge.
+            </p>
+          </div>
+
+          <div>
+            <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.5rem; text-transform: uppercase;">CORKAGE POLICY</h4>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8;">
+              Guests may bring up to two bottles of rare personal cellar bottles not currently listed in our Sommelier Vault ($95 corkage per 750ml).
+            </p>
+          </div>
+
+          <div>
+            <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.5rem; text-transform: uppercase;">PRIVATE SALON INQUIRIES</h4>
+            <p style="font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8;">
+              For private dining buyouts exceeding 12 guests or bespoke wine flight curation, contact our Head Concierge at concierge@noire-paris.com.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">NOIRÉ</a>
+          <p>“Contemporary dining in the heart of the city. An evening beyond the ordinary.”</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">The Tasting Menu</a></li>
+            <li><a href="experience.html">The Experience</a></li>
+            <li><a href="about.html">Philosophy & Team</a></li>
+            <li><a href="journal.html">Journal & Press</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">CONCIERGE</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+33142680090">+33 1 42 68 00 90</a></li>
+            <li><a href="mailto:concierge@noire-paris.com">concierge@noire-paris.com</a></li>
+            <li><a href="reservations.html">VIP Dining Pass</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">LOCATION</h4>
+          <div class="footer-info-item">42 Avenue Montaigne, 75008 Paris</div>
+          <div class="footer-info-item">Tuesday – Sunday · 18:30 – 00:00</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ RESTAURANT GROUP. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/reservations.js"></script>
+</body>
+</html>

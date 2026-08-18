@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Menu & Cellar — NOIRÉ | Haute Gastronomie</title>
+  <meta name="description" content="Explore the 12-course Noiré Experience, Botanical Synthesis, and 2,400 Grand Cru selections from our subterranean sommelier vault.">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A880'>✦</text></svg>">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="site-logo" aria-label="NOIRÉ Homepage">
+        <span class="logo-main">NOIRÉ</span>
+        <span class="logo-sub">HAUTE GASTRONOMIE</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="menu.html" class="nav-link active" data-cursor="EXPLORE">MENU</a>
+        <a href="experience.html" class="nav-link" data-cursor="DISCOVER">EXPERIENCE</a>
+        <a href="about.html" class="nav-link" data-cursor="STORY">ABOUT</a>
+        <a href="journal.html" class="nav-link" data-cursor="READ">JOURNAL</a>
+        <a href="reservations.html" class="nav-link" data-cursor="BOOK">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="audio-toggle" id="audioToggleBtn" title="Toggle Atmosphere Audio" aria-label="Atmosphere Audio">
+          <div class="audio-wave"><span></span><span></span><span></span><span></span></div>
+        </button>
+        <a href="reservations.html" class="btn-reserve-nav" data-cursor="RESERVE"><span>RESERVE</span></a>
+        <button class="mobile-toggle" aria-label="Open Navigation Drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="num">01</span> HOME</a></li>
+      <li><a href="menu.html" class="mobile-nav-link active"><span class="num">02</span> MENU</a></li>
+      <li><a href="experience.html" class="mobile-nav-link"><span class="num">03</span> EXPERIENCE</a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span class="num">04</span> ABOUT</a></li>
+      <li><a href="journal.html" class="mobile-nav-link"><span class="num">05</span> JOURNAL</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link"><span class="num">06</span> RESERVATIONS</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Menu Header Hero -->
+    <section class="menu-page-header">
+      <div class="container">
+        <span class="eyebrow reveal-elem">AUTUMN / WINTER 2026 EDITION</span>
+        <h1 class="font-serif reveal-elem delay-1" style="font-size: clamp(2.8rem, 5.5vw, 5rem);">A MENU WITHOUT COMPROMISE</h1>
+        <p class="reveal-elem delay-2" style="max-width: 680px; margin: 1rem auto 0; font-size: 1.1rem; color: var(--text-secondary);">
+          Our menus evolve with the moon and seasonal harvests. Each dish is an ode to primal elemental heat and microscopic precision.
+        </p>
+
+        <!-- Navigation Tabs -->
+        <div class="menu-tabs-nav reveal-elem delay-3">
+          <button class="menu-tab-btn active" data-target="grandTasting">THE NOIRÉ EXPERIENCE</button>
+          <button class="menu-tab-btn" data-target="botanical">BOTANICAL SYNTHESIS</button>
+          <button class="menu-tab-btn" data-target="alacarte">A LA CARTE & SIGNATURES</button>
+          <button class="menu-tab-btn" data-target="cellar">SOMMELIER CELLAR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Content Container -->
+    <section class="section-spacing" style="padding-top: 0;">
+      <div class="container-narrow">
+        
+        <!-- Interactive Controls Bar: Filters & Currency -->
+        <div class="menu-meta-bar reveal-elem">
+          <div class="menu-filter-tags">
+            <span class="filter-chip active" data-filter="all">All Courses</span>
+            <span class="filter-chip" data-filter="gluten-free">Gluten-Free</span>
+            <span class="filter-chip" data-filter="dairy-free">Dairy-Free</span>
+            <span class="filter-chip" data-filter="signature">Chef's Signature</span>
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <label for="currencySelector" style="font-family: var(--font-display); font-size: 0.7rem; letter-spacing: 0.15em; color: var(--gold-primary);">CURRENCY:</label>
+            <select id="currencySelector" style="background: var(--bg-tertiary); border: 1px solid var(--border-medium); color: var(--text-primary); padding: 0.4rem 0.8rem; font-family: var(--font-mono); font-size: 0.8rem; outline: none; cursor: pointer;">
+              <option value="USD" selected>USD ($)</option>
+              <option value="EUR">EUR (€)</option>
+              <option value="GBP">GBP (£)</option>
+              <option value="INR">INR (₹)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             TAB 1: THE NOIRÉ GRAND EXPERIENCE (12 COURSES)
+             ========================================================================== -->
+        <div class="menu-section-block active" id="grandTasting">
+          
+          <div style="background: rgba(197, 168, 128, 0.04); border: 1px solid var(--border-gold); padding: 2rem; margin-bottom: 3.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.25rem;">12-COURSE TASTING MENU</span>
+              <h3 class="font-serif" style="font-size: 1.8rem;">The Noiré Grand Journey</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">Approximate duration: 3 hours · Curated by Chef Antoine Noiré</p>
+            </div>
+            <div style="text-align: right;">
+              <div class="menu-pricing-badge" data-base-price="240">$240</div>
+              <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">PER GUEST · WINE PAIRING +$160</span>
+            </div>
+          </div>
+
+          <!-- Course Group 1: AMUSE -->
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>ACT I — AMUSE & OCEAN AWAKENING</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">COURSES 01 – 03</span>
+            </div>
+
+            <!-- Dish 1 -->
+            <div class="dish-card-luxury" data-tags="gluten-free signature" data-story="A fragile crisp of wild nori filled with 48-hour cold-smoked trout roe and finished with wild wood sorrel harvested that morning." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Smoked Ocean Trout Tartlet</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Wild Nori Cracker · Cold-Smoked Trout Roe · Shiso Blossom · Bergamot Emulsion</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2015 Champagne Salon ‘Cuvée S’ Le Mesnil Blanc de Blancs</div>
+              </div>
+              <div class="dish-cost" data-base-price="28">$28</div>
+            </div>
+
+            <!-- Dish 2 -->
+            <div class="dish-card-luxury" data-tags="gluten-free" data-story="Live Brittany sea urchin gently warmed over white binchotan coals, enveloped in a velouté of roasted dashi and winter truffle foam." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Brittany Sea Urchin & Dashi Cloud</h4>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Roasted Kombu Broth · Sea Urchin Soufflé · Truffle Snow · Coastal Herbs</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2020 Domaine Leflaive Puligny-Montrachet 1er Cru</div>
+              </div>
+              <div class="dish-cost" data-base-price="36">$36</div>
+            </div>
+
+            <!-- Dish 3 -->
+            <div class="dish-card-luxury" data-tags="signature" data-story="Aged in dark French oak for 90 days, served over a hand-rolled buckwheat pillow with smoked Normandy crème fraîche." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Imperial Oscietra Caviar on Charcoal Brioche</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                </div>
+                <p class="dish-notes">Charcoal Brioche · Smoked Crème Fraîche · Finger Lime Pearls · Gold Dust</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2012 Dom Pérignon Vintage Brut</div>
+              </div>
+              <div class="dish-cost" data-base-price="48">$48</div>
+            </div>
+          </div>
+
+          <!-- Course Group 2: FIRE & TERROIR -->
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>ACT II — CRUSTACEA & TERROIR</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">COURSES 04 – 07</span>
+            </div>
+
+            <!-- Dish 4 -->
+            <div class="dish-card-luxury" data-tags="gluten-free signature" data-story="Sweet hand-dived langoustine from Norway gently bathed in cultured butter infused with foraged pine oil and white kelp reduction." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Norwegian Langoustine & Périgord Truffle</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Butter-poached sweet shellfish · Shaved winter black diamond truffle · Kelp dashi reduction</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2019 Domaine Coche-Dury Meursault</div>
+              </div>
+              <div class="dish-cost" data-base-price="82">$82</div>
+            </div>
+
+            <!-- Dish 5 -->
+            <div class="dish-card-luxury" data-tags="dairy-free" data-story="Wild Atlantic black cod cured in 5-year aged red miso, broiled under intense fire until caramelized, served with fermented radish broth." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Glazed Black Cod in 5-Year Miso</h4>
+                  <span class="dish-badge">DF</span>
+                </div>
+                <p class="dish-notes">Smoked Red Miso · Pickled Chanterelles · Turnip Silk · Shiso Oil</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2018 Jean-Louis Chave Hermitage Blanc</div>
+              </div>
+              <div class="dish-cost" data-base-price="64">$64</div>
+            </div>
+
+            <!-- Dish 6 -->
+            <div class="dish-card-luxury" data-tags="gluten-free signature" data-story="Highest BMS 12 Miyazaki A5 tenderloin kissed by Japanese binchotan charcoal for three seconds, served with fermented black garlic reduction." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Charred Miyazaki A5 Wagyu Tenderloin</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Fermented Black Garlic · Morel Mushrooms · Smoked Bone Marrow Jus · Lavender Ash</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2010 Château Margaux Premier Grand Cru Classé</div>
+              </div>
+              <div class="dish-cost" data-base-price="95">$95</div>
+            </div>
+          </div>
+
+          <!-- Course Group 3: DESSERT & THE VOID -->
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>ACT III — THE SWEET VOID & DIGESTIFS</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">COURSES 08 – 12</span>
+            </div>
+
+            <!-- Dish 7 -->
+            <div class="dish-card-luxury" data-tags="gluten-free" data-story="A refreshing palate transformation combining frozen wild wood sorrel granite, shiso snow, and sparkling champagne bubbles." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Foraged Shiso & Champagne Granita</h4>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Wild Sorrel · Frozen Shiso Snow · Yuzu Caviar · Elderflower Mist</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2017 Château d'Yquem Sauternes</div>
+              </div>
+              <div class="dish-cost" data-base-price="24">$24</div>
+            </div>
+
+            <!-- Dish 8 -->
+            <div class="dish-card-luxury" data-tags="signature" data-story="A fragile sphere of single-estate 75% dark chocolate enclosing smoked sea salt caramel, misted at table with 30-year peated Islay single malt." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">The Obsidian Dark Chocolate Sphere</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                </div>
+                <p class="dish-notes">75% Venezuelan Cacao · Smoked 24k Gold · Tonka Bean Mousse · Peated Islay Mist</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 1982 Blandy's Vintage Bual Madeira</div>
+              </div>
+              <div class="dish-cost" data-base-price="42">$42</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ==========================================================================
+             TAB 2: THE BOTANICAL SYNTHESIS (VEGAN & TERROIR)
+             ========================================================================== -->
+        <div class="menu-section-block" id="botanical">
+          <div style="background: rgba(197, 168, 128, 0.04); border: 1px solid var(--border-gold); padding: 2rem; margin-bottom: 3.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem;">
+            <div>
+              <span class="eyebrow" style="margin-bottom: 0.25rem;">10-COURSE PLANT-FORWARD EXPERIENCE</span>
+              <h3 class="font-serif" style="font-size: 1.8rem;">The Botanical Synthesis</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary);">100% Plant-based · Ancient grains, foraged fungi & ancestral fermentation</p>
+            </div>
+            <div style="text-align: right;">
+              <div class="menu-pricing-badge" data-base-price="210">$210</div>
+              <span style="font-size: 0.75rem; color: var(--text-muted); font-family: var(--font-mono);">PER GUEST · BOTANICAL INFUSION PAIRING +$120</span>
+            </div>
+          </div>
+
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>ROOTS, SPORES & WILD FERMENTS</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">HIGHLIGHTS</span>
+            </div>
+
+            <div class="dish-card-luxury" data-tags="gluten-free dairy-free" data-story="Salt-baked heirloom beetroot aged for 14 days, glazed in fermented black currant vinegar and garnished with smoked hazelnut cream." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Aged Heirloom Beetroot & Smoked Hazelnut</h4>
+                  <span class="dish-badge">VEGAN</span>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">14-Day Salt Aged Beetroot · Black Currant Glaze · Wild Sorrel · Cultured Hazelnut Milk</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2021 Gut Oggau ‘Theodora’ Biodynamic Natural Wine</div>
+              </div>
+              <div class="dish-cost" data-base-price="34">$34</div>
+            </div>
+
+            <div class="dish-card-luxury" data-tags="gluten-free dairy-free signature" data-story="Wild lion's mane mushroom slow-braised in pine needle dashi and seared on binchotan charcoal." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Charred Lion’s Mane & Pine Dashi</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                  <span class="dish-badge">VEGAN</span>
+                </div>
+                <p class="dish-notes">Wild Foraged Fungi · 72-hour Pine Needle Reduction · Smoked Chestnut Purée</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2018 Domaine Dujac Morey-Saint-Denis</div>
+              </div>
+              <div class="dish-cost" data-base-price="42">$42</div>
+            </div>
+
+            <div class="dish-card-luxury" data-tags="gluten-free dairy-free" data-story="Velvety roasted Jerusalem artichoke mousse accented by crispy sunchoke skins and black winter Périgord truffle shavings." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Jerusalem Artichoke Silk & Black Diamond Truffle</h4>
+                  <span class="dish-badge">VEGAN</span>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Roasted Sunchoke Velouté · Truffle Oil Infusion · Smoked Almond Crisp</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2019 Jean-Marc Roulot Meursault</div>
+              </div>
+              <div class="dish-cost" data-base-price="38">$38</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             TAB 3: A LA CARTE & SIGNATURES
+             ========================================================================== -->
+        <div class="menu-section-block" id="alacarte">
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>THE CHEF'S RESERVE SELECTIONS</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">INDIVIDUAL PLATES</span>
+            </div>
+
+            <div class="dish-card-luxury" data-tags="signature" data-story="35-day dry aged ribeye of French Simmental beef, brushed with bone marrow fat and served with wood-fired shallots." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Dry-Aged Simmental Ribeye (300g)</h4>
+                  <span class="dish-badge">SIGNATURE</span>
+                </div>
+                <p class="dish-notes">Artisanal Binchotan Sear · Charred Confit Shallot · Fermented Black Peppercorn Glaze</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2015 Tenuta San Guido Sassicaia Bolgheri</div>
+              </div>
+              <div class="dish-cost" data-base-price="120">$120</div>
+            </div>
+
+            <div class="dish-card-luxury" data-tags="gluten-free" data-story="Whole blue lobster from Brittany roasted in its shell with seaweed butter, finished with flamed Cognac." data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">Whole Brittany Blue Lobster in Embers</h4>
+                  <span class="dish-badge">GF</span>
+                </div>
+                <p class="dish-notes">Seaweed Emulsion · Flamed Hennessy Paradis · Coral Butter · Coastal Samphire</p>
+                <div class="dish-pairing-preview">🍷 Pairing: 2018 Louis Latour Corton-Charlemagne Grand Cru</div>
+              </div>
+              <div class="dish-cost" data-base-price="145">$145</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================================================
+             TAB 4: SOMMELIER CELLAR
+             ========================================================================== -->
+        <div class="menu-section-block" id="cellar">
+          <div class="course-group">
+            <div class="course-group-heading">
+              <span>THE VAULT · ICONIC VINTAGES & PAIRINGS</span>
+              <span style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted);">2,400 ALLOCATIONS</span>
+            </div>
+
+            <div class="dish-card-luxury" data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">The Grand Cru Master Flight (6 Glasses)</h4>
+                  <span class="dish-badge">SOMMELIER'S PRIDE</span>
+                </div>
+                <p class="dish-notes">Includes 2015 Dom Pérignon, 2018 Batard-Montrachet, 2010 Château Margaux & 1982 Madeira</p>
+              </div>
+              <div class="dish-cost" data-base-price="160">$160</div>
+            </div>
+
+            <div class="dish-card-luxury" data-cursor="INSPECT">
+              <div>
+                <div class="dish-card-header">
+                  <h4 class="dish-name">The Rare & Allocated Legends Flight (6 Glasses)</h4>
+                  <span class="dish-badge">RARE ALLOCATION</span>
+                </div>
+                <p class="dish-notes">Featuring 2005 Domaine de la Romanée-Conti, 1996 Château Lafite Rothschild & 1988 Château d'Yquem</p>
+              </div>
+              <div class="dish-cost" data-base-price="320">$320</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom Reserve Teaser -->
+    <section class="section-spacing" style="border-top: 1px solid var(--border-subtle); text-align: center;">
+      <div class="container">
+        <span class="eyebrow" style="justify-content: center;">EXPERIENCE OUR CULINARY ART</span>
+        <h2 class="font-serif" style="margin-bottom: 1.5rem;">READY FOR AN UNFORGETTABLE EVENING?</h2>
+        <a href="reservations.html" class="btn btn-primary" data-cursor="BOOK">
+          <span>RESERVE YOUR TABLE</span>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">NOIRÉ</a>
+          <p>“Contemporary dining in the heart of the city. An evening beyond the ordinary.”</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">The Tasting Menu</a></li>
+            <li><a href="experience.html">The Experience</a></li>
+            <li><a href="about.html">Philosophy & Team</a></li>
+            <li><a href="journal.html">Journal & Press</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">CONNECT</h4>
+          <ul class="footer-links">
+            <li><a href="reservations.html">Private Dining</a></li>
+            <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a></li>
+            <li><a href="journal.html">Press Archive</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">CONTACT</h4>
+          <div class="footer-info-item">42 Avenue Montaigne, 75008 Paris</div>
+          <div class="footer-info-item">+33 1 42 68 00 90</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ RESTAURANT GROUP. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

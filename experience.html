@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Experience & Atmosphere — NOIRÉ | Haute Gastronomie</title>
+  <meta name="description" content="Immerse in the sensory choreography of NOIRÉ: our 3-Act culinary journey, architectural acoustic chambers, Chef's hearth counter, and sommelier vault.">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' fill='%23C5A880'>✦</text></svg>">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="site-logo" aria-label="NOIRÉ Homepage">
+        <span class="logo-main">NOIRÉ</span>
+        <span class="logo-sub">HAUTE GASTRONOMIE</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="menu.html" class="nav-link" data-cursor="EXPLORE">MENU</a>
+        <a href="experience.html" class="nav-link active" data-cursor="DISCOVER">EXPERIENCE</a>
+        <a href="about.html" class="nav-link" data-cursor="STORY">ABOUT</a>
+        <a href="journal.html" class="nav-link" data-cursor="READ">JOURNAL</a>
+        <a href="reservations.html" class="nav-link" data-cursor="BOOK">CONTACT</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="audio-toggle" id="audioToggleBtn" title="Toggle Atmosphere Audio" aria-label="Atmosphere Audio">
+          <div class="audio-wave"><span></span><span></span><span></span><span></span></div>
+        </button>
+        <a href="reservations.html" class="btn-reserve-nav" data-cursor="RESERVE"><span>RESERVE</span></a>
+        <button class="mobile-toggle" aria-label="Open Navigation Drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link"><span class="num">01</span> HOME</a></li>
+      <li><a href="menu.html" class="mobile-nav-link"><span class="num">02</span> MENU</a></li>
+      <li><a href="experience.html" class="mobile-nav-link active"><span class="num">03</span> EXPERIENCE</a></li>
+      <li><a href="about.html" class="mobile-nav-link"><span class="num">04</span> ABOUT</a></li>
+      <li><a href="journal.html" class="mobile-nav-link"><span class="num">05</span> JOURNAL</a></li>
+      <li><a href="reservations.html" class="mobile-nav-link"><span class="num">06</span> RESERVATIONS</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Experience Page Hero -->
+    <section class="hero-section" style="min-height: 70vh;">
+      <div class="hero-bg-wrapper">
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=1920&auto=format&fit=crop&q=90" alt="NOIRÉ Atmosphere" class="hero-bg-image">
+      </div>
+      <div class="hero-overlay" style="background: radial-gradient(circle, rgba(8,8,10,0.5) 0%, rgba(8,8,10,0.95) 85%);"></div>
+
+      <div class="hero-content">
+        <span class="eyebrow reveal-elem">A SENSORY CHOREOGRAPHY</span>
+        <h1 class="hero-title reveal-elem delay-1" style="font-size: clamp(2.8rem, 5.5vw, 5rem);">THE NOIRÉ EXPERIENCE</h1>
+        <p class="hero-tagline reveal-elem delay-2">“An evening engineered for the five senses.”</p>
+      </div>
+    </section>
+
+    <!-- The 3-Act Progression Timeline -->
+    <section class="section-spacing">
+      <div class="container">
+        <div style="text-align: center; max-width: 760px; margin: 0 auto 5rem;">
+          <span class="eyebrow reveal-elem" style="justify-content: center;">TEMPORAL CHOREOGRAPHY</span>
+          <h2 class="font-serif reveal-elem delay-1">THE THREE ACTS OF DINING</h2>
+          <p class="reveal-elem delay-2" style="margin-top: 1rem;">
+            From the moment your footsteps touch our acoustic stone foyer, the world outside ceases to exist. Your evening unfolds across three seamless acts.
+          </p>
+        </div>
+
+        <div class="act-timeline">
+          
+          <!-- Act 1 -->
+          <div class="act-item reveal-elem">
+            <div class="act-dot"></div>
+            <div class="act-image">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&auto=format&fit=crop&q=85" alt="Act I Arrival">
+            </div>
+            <div class="act-content">
+              <div class="act-num">ACT I · ARRIVAL & ELIXIRS</div>
+              <h3 class="font-serif">The Descent into Stillness</h3>
+              <p style="margin-bottom: 1.25rem;">
+                Cross our darkened basalt threshold. The hum of the city dissolves into our calibrated 48-decibel soundscape. Guests are received with warm scented cedar towels and custom cold-distilled botanicals.
+              </p>
+              <p style="color: var(--gold-light); font-style: italic; font-size: 0.95rem;">
+                “The palate is primed with wild mountain spruce oil, fermented sea salt crisps, and rare vintage blanc de blancs.”
+              </p>
+            </div>
+          </div>
+
+          <!-- Act 2 -->
+          <div class="act-item reveal-elem">
+            <div class="act-dot"></div>
+            <div class="act-image">
+              <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=1000&auto=format&fit=crop&q=85" alt="Act II Fire & Hearth">
+            </div>
+            <div class="act-content">
+              <div class="act-num">ACT II · HEARTH & HARMONY</div>
+              <h3 class="font-serif">The Theatre of Fire</h3>
+              <p style="margin-bottom: 1.25rem;">
+                The heart of Noiré comes alive. Kishu white binchotan coals glow at 1,000°C. Langoustines, dry-aged Miyazaki wagyu, and winter Périgord truffles are transformed by intense heat and delicate smoke.
+              </p>
+              <p style="color: var(--gold-light); font-style: italic; font-size: 0.95rem;">
+                “Every plate arrives under a pinhole spotlight, illuminating texture and color against pure dark obsidian slate.”
+              </p>
+            </div>
+          </div>
+
+          <!-- Act 3 -->
+          <div class="act-item reveal-elem">
+            <div class="act-dot"></div>
+            <div class="act-image">
+              <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=85" alt="Act III Sweet Void">
+            </div>
+            <div class="act-content">
+              <div class="act-num">ACT III · THE OBSIDIAN TWILIGHT</div>
+              <h3 class="font-serif">The Sweet Twilight & Vault Digestifs</h3>
+              <p style="margin-bottom: 1.25rem;">
+                The evening culminates in sensual decadence. Smoked 24k gold chocolate spheres melt into peated Islay single malt mists, followed by rare post-phylloxera Madeiras poured directly from our subterranean vault.
+              </p>
+              <p style="color: var(--gold-light); font-style: italic; font-size: 0.95rem;">
+                “Time slows down. The conversation lingers over artisan herbal distillations and hand-rolled dark chocolate truffles.”
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- The 4 Distinct Spaces Showcase -->
+    <section class="section-spacing" style="background-color: #070709;">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 2rem; margin-bottom: 3.5rem;">
+          <div>
+            <span class="eyebrow reveal-elem">ARCHITECTURAL ENVIRONMENTS</span>
+            <h2 class="font-serif reveal-elem delay-1">THE FOUR SANCTUARIES</h2>
+          </div>
+          <p class="reveal-elem delay-2" style="max-width: 480px;">
+            Designed by architect Jean-Paul Sorel, each chamber offers a distinct perspective on our culinary theatre.
+          </p>
+        </div>
+
+        <div class="spaces-grid">
+          
+          <!-- Space 1 -->
+          <div class="space-card reveal-elem">
+            <div class="space-image">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&auto=format&fit=crop&q=85" alt="The Main Chamber">
+            </div>
+            <div class="space-body">
+              <h4 class="font-serif">The Main Obsidian Chamber</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                Twelve widely spaced tables enveloped in acoustic charcoal linen and fluted black basalt stone. Designed for intimate romantic evenings and profound conversation.
+              </p>
+              <div class="space-meta">
+                <span>CAPACITY: 2 – 4 GUESTS</span>
+                <span>AMBIANCE: CANDLELIT</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Space 2 -->
+          <div class="space-card reveal-elem delay-1">
+            <div class="space-image">
+              <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&auto=format&fit=crop&q=85" alt="Chef's Hearth Counter">
+            </div>
+            <div class="space-body">
+              <h4 class="font-serif">The Chef's Hearth Counter</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                Eight front-row seats directly overlooking the binchotan charcoal station. Interact directly with Chef Antoine Noiré as courses are assembled live.
+              </p>
+              <div class="space-meta">
+                <span>CAPACITY: 8 SEATS TOTAL</span>
+                <span>EXPERIENCE: OMAKASE THEATRE</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Space 3 -->
+          <div class="space-card reveal-elem">
+            <div class="space-image">
+              <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=900&auto=format&fit=crop&q=85" alt="The Sommelier Vault">
+            </div>
+            <div class="space-body">
+              <h4 class="font-serif">The Sommelier Vault</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                A subterranean glass-encased cellar housing 2,400 allocated Grand Crus. Hosts private tasting flights curated by Head Sommelier Éléonore Vance.
+              </p>
+              <div class="space-meta">
+                <span>CAPACITY: 2 – 6 GUESTS</span>
+                <span>EXPERIENCE: CELLAR FLIGHTS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Space 4 -->
+          <div class="space-card reveal-elem delay-1">
+            <div class="space-image">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&auto=format&fit=crop&q=85" alt="The Private Salon">
+            </div>
+            <div class="space-body">
+              <h4 class="font-serif">The Salon Privé</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                An ultra-exclusive private dining suite featuring custom onyx dining table, discreet private entrance, personal chef brigade, and bespoke playlist acoustics.
+              </p>
+              <div class="space-meta">
+                <span>CAPACITY: 8 – 14 GUESTS</span>
+                <span>SERVICE: DEDICATED BRIGADE</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Dress Code & House Protocol -->
+    <section class="section-spacing">
+      <div class="container-narrow">
+        <div style="border: 1px solid var(--border-gold); background: var(--bg-secondary); padding: clamp(2.5rem, 6vw, 4.5rem);">
+          <span class="eyebrow" style="margin-bottom: 1rem;">HOUSE ETIQUETTE & PROTOCOLS</span>
+          <h2 class="font-serif" style="margin-bottom: 2rem;">PREPARING FOR YOUR EVENING</h2>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 2rem;">
+            <div>
+              <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.75rem; text-transform: uppercase;">ATTIRE GUIDELINE</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                We invite guests to dress in sophisticated evening or dark cocktail attire. Jackets are encouraged for gentlemen. Athletic wear, shorts, and casual sandals are politely prohibited.
+              </p>
+            </div>
+
+            <div>
+              <h4 style="font-family: var(--font-display); font-size: 0.85rem; letter-spacing: 0.15em; color: var(--gold-primary); margin-bottom: 0.75rem; text-transform: uppercase;">DIGITAL COURTESY</h4>
+              <p style="font-size: 0.95rem; color: var(--text-secondary);">
+                To maintain the sensual acoustic serenity of the dining room, phone calls are restricted to the vestibule. Flash photography is not permitted.
+              </p>
+            </div>
+          </div>
+
+          <div style="text-align: center; border-top: 1px solid var(--border-subtle); padding-top: 2rem; margin-top: 2rem;">
+            <a href="reservations.html" class="btn btn-primary" data-cursor="BOOK">
+              <span>SECURE YOUR RESERVATION</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">NOIRÉ</a>
+          <p>“Contemporary dining in the heart of the city. An evening beyond the ordinary.”</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="menu.html">The Tasting Menu</a></li>
+            <li><a href="experience.html">The Experience</a></li>
+            <li><a href="about.html">Philosophy & Team</a></li>
+            <li><a href="journal.html">Journal & Press</a></li>
+            <li><a href="reservations.html">Reservations</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">SPACES</h4>
+          <ul class="footer-links">
+            <li><a href="experience.html">Main Chamber</a></li>
+            <li><a href="experience.html">Hearth Counter</a></li>
+            <li><a href="experience.html">Sommelier Vault</a></li>
+            <li><a href="experience.html">Salon Privé</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">CONTACT</h4>
+          <div class="footer-info-item">42 Avenue Montaigne, 75008 Paris</div>
+          <div class="footer-info-item">+33 1 42 68 00 90</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NOIRÉ RESTAURANT GROUP. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
